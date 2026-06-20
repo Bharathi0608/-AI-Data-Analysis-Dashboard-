@@ -4,6 +4,17 @@ An enterprise-grade, AI-powered data analysis dashboard built with **Streamlit**
 
 Upload any CSV or Excel file to instantly visualize, forecast, and analyze your data using natural language.
 
+## Screenshots
+
+### 🏠 Landing Page
+![Landing Page](screenshots/landing_page.png)
+
+### 📈 Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### 🤖 AI Analyst Core
+![AI Analyst](screenshots/ai_analyst.png)
+
 ## Features
 
 - 📈 **Dynamic Visualizations** — Interactive Plotly charts with X/Y axis selection and chart type switching
