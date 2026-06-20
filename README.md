@@ -6,14 +6,20 @@ Upload any CSV or Excel file to instantly visualize, forecast, and analyze your 
 
 ## Screenshots
 
-### 🏠 Landing Page
-![Landing Page](screenshots/landing_page.png)
+## Screenshots
 
-### 📈 Dashboard
-![Dashboard](screenshots/dashboard.png)
+### 🏠 Landing Page
+
+![Landing Page](screenshots/landing_page.jpeg)
+
+### 📊 Dashboard
+
+![Dashboard](screenshots/dashboard.jpeg)
 
 ### 🤖 AI Analyst Core
-![AI Analyst](screenshots/ai_analyst.png)
+
+![AI Analyst](screenshots/ai_analyst.jpeg)
+
 
 ## Features
 
